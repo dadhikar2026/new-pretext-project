@@ -1,0 +1,18 @@
+WARNING : Using CLI version 2.38.1 but project's `requirements.txt`
+WARNING : is configured to use 2.37.1. Consider either installing
+WARNING : CLI version 2.37.1 or running `pretext update`
+WARNING : to update `requirements.txt` and other managed files to match 2.38.1.
+INFO    : Building target web
+INFO    : with root of tree below sec-5-1
+INFO    : XSL conversion of /workspaces/pretext-codespace/new-pretext-project/source/main.ptx by /root/.ptx/2.38.1/core/xsl/utilities/pretext-enhanced-source.xsl
+ERROR   : Error loading /workspaces/pretext-codespace/new-pretext-project/source/sec-5-1.ptx: Extra content at the end of the document, line 658, column 1 (sec-5-1.ptx, line 658)
+ERROR   : Error assembling source file: Extra content at the end of the document, line 658, column 1 (sec-5-1.ptx, line 658)
+CRITICAL: XML syntax for source file is invalid
+INFO    : ------------------------
+CRITICAL: Failed to build without errors.  Exiting...
+INFO    : 
+----------------------------------------------------
+INFO    : While running pretext, the following errors occurred:
+
+INFO    : (see log messages above or in the 'logs' folder for more information)
+INFO    : ----------------------------------------------------

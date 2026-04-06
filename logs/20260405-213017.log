@@ -1,0 +1,50 @@
+WARNING : Using CLI version 2.38.1 but project's `requirements.txt`
+WARNING : is configured to use 2.37.1. Consider either installing
+WARNING : CLI version 2.37.1 or running `pretext update`
+WARNING : to update `requirements.txt` and other managed files to match 2.38.1.
+INFO    : Building target web
+INFO    : with root of tree below sec-3-5
+INFO    : XSL conversion of /workspaces/pretext-codespace/new-pretext-project/source/main.ptx by /root/.ptx/2.38.1/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : successful application of /root/.ptx/2.38.1/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : Generating any needed assets.
+INFO    : converting latex-image pictures from /workspaces/pretext-codespace/new-pretext-project/source/main.ptx to svg graphics for placement in /workspaces/pretext-codespace/new-pretext-project/generated-assets/latex-image
+INFO    : extracting latex-image pictures from /workspaces/pretext-codespace/new-pretext-project/source/main.ptx
+INFO    : string parameters passed to extraction stylesheet: {'cli.version': '2.38', 'publisher': '/workspaces/pretext-codespace/new-pretext-project/publication/publication.ptx', 'subtree': 'sec-3-5'}
+INFO    : discovering source file's directory name: /workspaces/pretext-codespace/new-pretext-project/source
+INFO    : verifying and expanding input directory: /workspaces/pretext-codespace/new-pretext-project/source/../generated-assets
+INFO    : input directory expanded to absolute path: /workspaces/pretext-codespace/new-pretext-project/generated-assets
+INFO    : verifying and expanding input directory: /workspaces/pretext-codespace/new-pretext-project/source/../assets
+INFO    : input directory expanded to absolute path: /workspaces/pretext-codespace/new-pretext-project/assets
+INFO    : XSL conversion of /workspaces/pretext-codespace/new-pretext-project/source/main.ptx by /root/.ptx/2.38.1/core/xsl/extract-latex-image.xsl
+INFO    : messages from the log for XSL processing:
+CRITICAL: * PTX:FATAL:   xml:id provided ("sec-3-5") for restriction to a subtree does not exist.  Quitting...
+ERROR   : processing with /root/.ptx/2.38.1/core/xsl/extract-latex-image.xsl has failed
+
+ERROR   : Unable to generate some latex-image assets:
+ PTX:FATAL:   xml:id provided ("sec-3-5") for restriction to a subtree does not exist.  Quitting...
+INFO    : Removing temporary directory /ptx-yqgwikw6
+INFO    : Finished generating assets.
+
+INFO    : Preparing to build into /workspaces/pretext-codespace/new-pretext-project/output/web.
+INFO    : XSL conversion of /workspaces/pretext-codespace/new-pretext-project/source/main.ptx by /root/.ptx/2.38.1/core/xsl/utilities/report-publisher-variables.xsl
+INFO    : successful application of /root/.ptx/2.38.1/core/xsl/utilities/report-publisher-variables.xsl
+INFO    : Downloading rs services file from https://runestone.academy/cdn/runestone/latest/webpack_static_imports.xml.
+INFO    : Runestone Services via online CDN query: version 7.13.1
+INFO    : Downloading Runestone Services, version 7.13.1
+INFO    : Extracting Runestone Services from archive file
+INFO    : Building custom css theme: theme-default-modern
+INFO    : converting /workspaces/pretext-codespace/new-pretext-project/source/main.ptx to HTML in /ptx-5tuaq9l_
+INFO    : XSL conversion of /workspaces/pretext-codespace/new-pretext-project/source/main.ptx by /root/.ptx/2.38.1/core/xsl/pretext-html.xsl
+INFO    : * PTX:INFO:   checking all deprecated elements.
+CRITICAL: * PTX:FATAL:  the @xml:id given as a subtree root ("sec-3-5") does not specify any element.  (Check spelling?)  Quitting...
+ERROR   : processing with /root/.ptx/2.38.1/core/xsl/pretext-html.xsl has failed
+
+CRITICAL: PTX:FATAL:  the @xml:id given as a subtree root ("sec-3-5") does not specify any element.  (Check spelling?)  Quitting...
+INFO    : ------------------------
+CRITICAL: Failed to build without errors.  Exiting...
+INFO    : 
+----------------------------------------------------
+INFO    : While running pretext, the following errors occurred:
+
+INFO    : (see log messages above or in the 'logs' folder for more information)
+INFO    : ----------------------------------------------------
